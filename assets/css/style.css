@@ -448,7 +448,7 @@ footer a {
   .blue-link {
     top: 15px;
     bottom: auto;
-    right: 3px;
+    right: -0.9rem;
   }
 
   .first-button {
@@ -467,4 +467,16 @@ footer a {
   .third-button a {
     color: #f0662a;
   }
+}
+
+.fas.fa-tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  opacity: 10%;
+  font-size: 4rem;
+}
+
+aside div {
+  position: relative;
 }
